@@ -37,4 +37,4 @@ grep -n "ipq-wifi-xiaomi_cr8806" target/linux/qualcommax/image/ipq50xx.mk | head
 echo "===== wpad 包 ====="
 ls package/network/services/hostapd/ 2>/dev/null | head -5
 
-# 结束。不要在这里跑 feeds update 或 make，工作流会做。
+# 结束。不要在这里跑 feeds update 或 make，工作流会做
